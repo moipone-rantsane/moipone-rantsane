@@ -3,7 +3,7 @@
 
 ## About Me
 
-I am an Informatics student preparing for my final year in 2027, with an interest in using technology to solve real-world problems.
+I am an Informatics student preparing for my final year in 2027 at the University of Pretoria, with an interest in using technology to solve real-world problems.
 
 I am passionate about software development, information systems, data analysis and database management.
 
