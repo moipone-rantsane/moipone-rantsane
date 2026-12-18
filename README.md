@@ -1,52 +1,50 @@
 
-# Hi there! 👋
+# Hey there! 👋 I'm Moipone Rantsane
 
-## About Me
+### 🎓 Information Systems Student | Aspiring Developer
 
-I am an Informatics student preparing for my final year in 2027 at the University of Pretoria, with an interest in using technology to solve real-world problems.
+I'm currently studying **Information Systems at the University of Pretoria**, and I'll be going into my final year in 2027.
 
-I am passionate about software development, information systems, data analysis and database management.
+I love exploring new things, especially anything related to technology, programming and how technology can be used to solve everyday problems. I'm always curious to learn something new, try different things and challenge myself to improve my skills.
 
-I enjoy learning new technologies, developing my programming skills and working on projects that allow me to apply my academic knowledge in practical situations.
+I'm still growing as a developer, and I'm using this space to share some of the things I've learned, projects I've worked on and new things I'm exploring along the way.
 
-## Technical Skills
+### 💻 Technologies & Tools
 
-**Programming Languages**
-- C#
-- JavaScript
-- R
+Here are some of the technologies I've worked with:
 
-**Data Analysis**
-- SAS
-- Microsoft Excel
+- **Programming:** C#, JavaScript, R
+- **Databases:** SQL
+- **Data Analysis:** SAS, Power BI
+- **Development Tools:** Visual Studio
 
-**Other Skills**
-- Database development
-- Problem-solving
-- Teamwork
-- Microsoft Office
+### 🚀 What I've Been Working On
 
-## Career Interests
+Through my university coursework and practical assignments, I've had the opportunity to:
 
-- Software Development
-- Information Systems
-- Data Analysis
-- Database Administration
-- Business Analysis
+- Develop websites and applications using Visual Studio.
+- Work with C# and JavaScript.
+- Create and work with SQL databases.
+- Explore data analysis using R and SAS.
+- Work with Power BI and data visualisation.
 
-## Current Goals
+I'm looking forward to building more projects, gaining practical experience and exploring different areas of technology.
 
-- Strengthen my programming skills.
-- Build practical software development projects.
-- Improve my database and data analysis skills.
-- Gain industry experience through internships and graduate programmes.
-- Continuously learn and explore new technologies.
+### 🌱 What I'm Currently Interested In
 
-## Projects
+- Software and application development.
+- Database design and management.
+- Data analysis and visualisation.
+- Information systems and business technology.
+- Learning new programming languages and technologies.
 
-My projects and practical work will be added here as I continue developing my technical skills.
+### 🎯 My Goals
 
-## Let's Connect!
+I'm looking forward to growing my technical skills, working on interesting projects, gaining industry experience and connecting with others in the tech community.
+
+### 🤝 Let's Connect!
+
+I'm always open to learning, sharing ideas and connecting with people who share an interest in technology.
 
 - LinkedIn: https://www.linkedin.com/in/moipone-rantsane-0947312b3/
 - Email: rantsanemoipone0@gmail.com
